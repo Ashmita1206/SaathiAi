@@ -1,0 +1,111 @@
+.home-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: calc(var(--spacing-unit) * 2);
+  background-color: var(--surface);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: calc(var(--spacing-unit) * 2);
+}
+
+.header h1 {
+  font-size: var(--font-size-large);
+  color: var(--text-primary);
+}
+
+.language-toggle {
+  font-size: var(--font-size-small);
+  padding: calc(var(--spacing-unit) * 1.5) calc(var(--spacing-unit) * 2);
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: calc(var(--spacing-unit) * 4);
+  gap: calc(var(--spacing-unit) * 4);
+}
+
+.voice-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--spacing-unit) * 2);
+}
+
+.tap-text {
+  font-size: var(--font-size-medium);
+  color: var(--text-secondary);
+}
+
+.text-input-section {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing-unit) * 2);
+}
+
+.input-group {
+  display: flex;
+  gap: calc(var(--spacing-unit) * 2);
+}
+
+.text-input {
+  flex: 1;
+  min-height: var(--touch-target-min);
+  padding: calc(var(--spacing-unit) * 2);
+  font-size: var(--font-size-medium);
+  border: 2px solid var(--surface);
+  border-radius: var(--border-radius);
+}
+
+.text-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.send-button {
+  padding: calc(var(--spacing-unit) * 2) calc(var(--spacing-unit) * 3);
+}
+
+.quick-help-section {
+  width: 100%;
+  max-width: 600px;
+}
+
+.quick-help-section h2 {
+  font-size: var(--font-size-large);
+  margin-bottom: calc(var(--spacing-unit) * 2);
+}
+
+.help-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: calc(var(--spacing-unit) * 2);
+}
+
+.help-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing-unit));
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .help-buttons {
+    grid-template-columns: 1fr 1fr;
+  }
+}
